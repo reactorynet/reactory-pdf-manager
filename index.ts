@@ -3,6 +3,7 @@ import services from './services';
 import pdfs from './pdfs';
 import types from './graph/types';
 import resolvers from './graph/resolvers';
+import env from './env';
 
 const ReactoryPdfManagerModule: Reactory.Server.IReactoryModule = {
   id: 'reactory-pdf-manager',
@@ -11,6 +12,7 @@ const ReactoryPdfManagerModule: Reactory.Server.IReactoryModule = {
   name: 'ReactoryPdfManager',
   dependencies: ['reactory-core'],
   priority: 5,
+  env,
   graphDefinitions: {
     Types: [...types],
     Resolvers: resolvers,
